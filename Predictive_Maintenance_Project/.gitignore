@@ -1,0 +1,92 @@
+# ============================================================
+# Predictive Maintenance for Autonomous Vehicles — .gitignore
+# ============================================================
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+*.spec
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+.envrc
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data (large raw files — keep processed + sample) ─────────
+data/raw/*.csv
+data/raw/*.txt
+data/raw/*.zip
+data/raw/*.gz
+!data/raw/.gitkeep
+
+# ── Saved models (keep .gitkeep, not large binaries) ─────────
+models/*.pkl
+models/*.joblib
+models/*.h5
+!models/.gitkeep
+
+# ── Reports (generated; commit only in CI) ───────────────────
+reports/*.png
+reports/*.pdf
+!reports/.gitkeep
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS artefacts ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ── IDE / editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ── Testing ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Type checking ────────────────────────────────────────────
+.mypy_cache/
+.pytype/
+
+# ── Streamlit ────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Miscellaneous ────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+secrets.yaml
+secrets.json
+.env.*
+!.env.example
